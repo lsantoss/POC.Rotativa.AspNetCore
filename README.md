@@ -8,7 +8,7 @@ This application contains an example of using the Rotativa.AspNetCore library, w
 
 - .Net 9
 
-## Libraries (only most important):
+## Dependencies (only most important):
 
 - Bootstrap
 - Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation
