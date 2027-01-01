@@ -5,6 +5,55 @@ dotnet_diagnostic.CA2254.severity = none
 
 # IDE0290: Usar construtor primário
 csharp_style_prefer_primary_constructors = false
+dotnet_diagnostic.IDE0290.severity = warning
 
-# IDE0160: Converter para bloquear o namespace com escopo
+# IDE0161: Converter para namespace com escopo de arquivo
 csharp_style_namespace_declarations = file_scoped
+dotnet_diagnostic.IDE0161.severity = warning
+
+# IDE0300: Usar expressão de coleção
+dotnet_style_prefer_collection_expression = when_types_loosely_match
+dotnet_diagnostic.IDE0300.severity = warning
+dotnet_diagnostic.IDE0301.severity = warning
+dotnet_diagnostic.IDE0302.severity = warning
+dotnet_diagnostic.IDE0303.severity = warning
+dotnet_diagnostic.IDE0304.severity = warning
+dotnet_diagnostic.IDE0305.severity = warning
+
+# IDE0029: Usar expressão de união
+dotnet_style_coalesce_expression = true
+dotnet_diagnostic.IDE0029.severity = warning
+dotnet_diagnostic.IDE0030.severity = warning
+
+# IDE0021: Usar corpo de expressão para construtores
+csharp_style_expression_bodied_constructors = false
+dotnet_diagnostic.IDE0021.severity = warning
+
+# IDE0022: Usar corpo de expressão para métodos
+csharp_style_expression_bodied_methods = when_on_single_line
+dotnet_diagnostic.IDE0022.severity = warning
+
+# IDE0024: Usar corpo de expressão para operadores
+csharp_style_expression_bodied_operators = when_on_single_line
+dotnet_diagnostic.IDE0023.severity = warning
+dotnet_diagnostic.IDE0024.severity = warning
+
+# IDE0025: Usar corpo de expressão para propriedades
+csharp_style_expression_bodied_properties = true
+dotnet_diagnostic.IDE0025.severity = warning
+
+# IDE0026: Usar corpo de expressão para indexadores
+csharp_style_expression_bodied_indexers = true
+dotnet_diagnostic.IDE0026.severity = warning
+
+# IDE0027: Usar corpo de expressão para acessadores
+csharp_style_expression_bodied_accessors = true
+dotnet_diagnostic.IDE0027.severity = warning
+
+# IDE0053: Usar corpo de expressão para expressões lambda
+csharp_style_expression_bodied_lambdas = true
+dotnet_diagnostic.IDE0053.severity = warning
+
+# IDE0061: Usar corpo de expressão para funções locais
+csharp_style_expression_bodied_local_functions = when_on_single_line
+dotnet_diagnostic.IDE0061.severity = warning

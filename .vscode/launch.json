@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Project",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/POC.Rotativa.AspNetCore/bin/Debug/net11.0/POC.Rotativa.AspNetCore.dll",
+      "cwd": "${workspaceFolder}/src/POC.Rotativa.AspNetCore",
+      "launchSettingsFilePath": "${workspaceFolder}/src/POC.Rotativa.AspNetCore/Properties/launchSettings.json",
+      "launchSettingsProfile": "Project",
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      }
+    },
+    {
+      "name": "Docker",
+      "type": "docker",
+      "request": "launch",
+      "preLaunchTask": "docker-run: debug",
+      "platform": "netCore",
+      "dockerServerReadyAction": {
+        "pattern": "\\bNow listening on:\\s+(https://\\S+)"
+      },
+      "netCore": {
+        "appProject": "${workspaceFolder}/src/POC.Rotativa.AspNetCore/POC.Rotativa.AspNetCore.csproj"
+      }
+    }
+  ]
+}
