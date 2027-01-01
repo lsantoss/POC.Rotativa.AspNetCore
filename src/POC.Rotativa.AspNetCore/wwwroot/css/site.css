@@ -1,4 +1,6 @@
 html {
+    position: relative;
+    min-height: 100%;
     font-size: 14px;
 }
 
@@ -6,11 +8,6 @@ html {
     html {
         font-size: 16px;
     }
-}
-
-html {
-    position: relative;
-    min-height: 100%;
 }
 
 body {
@@ -23,37 +20,8 @@ a.navbar-brand {
     word-break: break-all;
 }
 
-a {
-    color: #0077cc;
-}
-
-.btn-primary {
-    color: #fff;
-    background-color: #1b6ec2;
-    border-color: #1861ac;
-}
-
-.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
-    color: #fff;
-    background-color: #1b6ec2;
-    border-color: #1861ac;
-}
-
-.border-top {
-    border-top: 1px solid #e5e5e5;
-}
-
-.border-bottom {
-    border-bottom: 1px solid #e5e5e5;
-}
-
 .box-shadow {
     box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
-}
-
-button.accept-policy {
-    font-size: 1rem;
-    line-height: inherit;
 }
 
 .footer {
@@ -66,20 +34,4 @@ button.accept-policy {
 
 td {
     vertical-align: middle;
-}
-
-#div-loader {
-    display: none;
-    z-index: 99999;
-    position: absolute;
-    height: auto;
-    width: auto;
-    margin-top: 300px;
-    margin-left: 50%;
-    text-align: center;
-}
-
-#loader {
-    height: 60px;
-    width: 60px;
 }
