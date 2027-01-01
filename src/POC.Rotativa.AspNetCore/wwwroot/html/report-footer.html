@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8" />
+    <title>Footer</title>
+    <link rel="stylesheet" href="../css/report.css" />
+    <style>
+        table {
+            border-top: 1px solid #dde3e9;
+            color: #6b7886;
+            font-size: 12px;
+        }
+
+        td {
+            padding-top: 10px;
+        }
+
+        td + td {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>&copy; <span id="year"></span> - Rotativa Asp.net Core</td>
+            <td>Page <span id="page"></span> of <span id="topage"></span></td>
+        </tr>
+    </table>
+
+    <script>
+        var values = { year: new Date().getFullYear() };
+
+        // wkhtmltopdf sends the number of the page in the address.
+        location.search.substring(1).split("&").forEach(function (item) {
+            var parts = item.split("=");
+            values[parts[0]] = decodeURIComponent(parts[1]);
+        });
+
+        ["year", "page", "topage"].forEach(function (id) {
+            document.getElementById(id).textContent = values[id];
+        });
+    </script>
+</body>
+</html>
