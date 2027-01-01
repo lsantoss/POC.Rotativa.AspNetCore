@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/#solution-itens/">
+    <File Path=".dockerignore" />
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/.github/" />
+  <Folder Name="/.github/workflows/">
+    <File Path=".github/workflows/build_and_test.yml" />
+  </Folder>
+  <Folder Name="/docs/" />
+  <Folder Name="/docs/guides/">
+    <File Path="docs/guides/dependencies.md" />
+    <File Path="docs/guides/getting-started.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/POC.Rotativa.AspNetCore/POC.Rotativa.AspNetCore.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Test.Integration/Test.Integration.csproj" />
+    <Project Path="test/Test.Unit/Test.Unit.csproj" />
+  </Folder>
+</Solution>
